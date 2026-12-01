@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vrajanath Vijay T M — Cloud Engineer portfolio. AWS, Linux, infrastructure, networking and automation.">
+  <meta name="theme-color" content="#080d18">
+  <title>Vrajanath Vijay T M | Cloud Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#080d18;--surface:#101a2a;--surface2:#142238;--text:#edf4ff;--muted:#9aabc2;--line:rgba(157,184,220,.15);--cyan:#5eead4;--blue:#67a8ff;--lime:#b7f171;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{margin:0;background:radial-gradient(ellipse at 82% 4%,rgba(54,111,195,.19),transparent 34rem),radial-gradient(ellipse at 4% 42%,rgba(40,192,170,.08),transparent 30rem),var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;line-height:1.7}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    header{position:sticky;top:0;z-index:20;background:rgba(8,13,24,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+    .brand{font-weight:800;letter-spacing:-.06em;font-size:1.15rem}.brand b{color:var(--cyan)}
+    .navlinks{display:flex;align-items:center;gap:27px;color:var(--muted);font-size:.86rem;font-weight:600}.navlinks a:hover{color:var(--cyan)}
+    .nav-cta{border:1px solid rgba(94,234,212,.4);padding:9px 15px;border-radius:9px;color:var(--cyan)}
+    .menu{display:none;background:transparent;color:var(--text);border:1px solid var(--line);border-radius:9px;padding:8px 12px;font-size:1.1rem}
+    .hero{min-height:690px;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:64px;padding:88px 0 100px}
+    .availability{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(183,241,113,.22);background:rgba(183,241,113,.06);color:#c9f69b;border-radius:99px;padding:7px 13px;font: .72rem 'DM Mono',monospace;letter-spacing:.08em;text-transform:uppercase}
+    .pulse{width:7px;height:7px;background:var(--lime);border-radius:50%;box-shadow:0 0 13px var(--lime)}
+    .overline{font: .76rem 'DM Mono',monospace;color:var(--cyan);letter-spacing:.14em;text-transform:uppercase}
+    h1{font-size:clamp(3.1rem,6.3vw,5.6rem);line-height:1.02;letter-spacing:-.075em;margin:23px 0 22px}
+    h1 span{display:block;background:linear-gradient(100deg,#f4f8ff 4%,#80baff 48%,#5eead4 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero-copy{max-width:640px;color:var(--muted);font-size:1.08rem;margin:0 0 30px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 18px;border-radius:10px;font-weight:800;font-size:.87rem;transition:.2s;border:1px solid transparent}
+    .btn:hover{transform:translateY(-3px)}.primary{background:var(--cyan);color:#07131a;box-shadow:0 10px 28px rgba(94,234,212,.13)}.secondary{border-color:var(--line);background:rgba(255,255,255,.025)}
+    .hero-visual{position:relative}.glow{position:absolute;inset:12% 8%;background:rgba(62,150,225,.17);filter:blur(65px);pointer-events:none}
+    .console{position:relative;border:1px solid rgba(130,173,225,.24);border-radius:18px;background:linear-gradient(145deg,rgba(19,34,55,.98),rgba(10,18,31,.98));box-shadow:0 28px 90px rgba(0,0,0,.35);overflow:hidden}
+    .console-head{display:flex;align-items:center;gap:7px;padding:15px 18px;border-bottom:1px solid var(--line);color:#8498b4;font: .7rem 'DM Mono',monospace}
+    .console-head i{width:8px;height:8px;border-radius:50%;background:#ff6b76}.console-head i:nth-child(2){background:#ffc45c}.console-head i:nth-child(3){background:#63d69a}.console-head span{margin-left:auto}
+    .console-body{padding:23px 24px 26px;font:.81rem/2.05 'DM Mono',monospace;color:#c5d5eb}
+    .prompt{color:var(--cyan)}.cmd{color:#f2f7ff}.comment{color:#7086a4}.success{color:#a9e88c}.console-footer{border-top:1px solid var(--line);padding:13px 20px;display:flex;justify-content:space-between;gap:12px;color:#91a7c2;font:.68rem 'DM Mono',monospace}
+    .mini-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:15px}.mini-stat{border:1px solid var(--line);background:rgba(15,27,44,.75);border-radius:11px;padding:13px}.mini-stat strong{display:block;color:var(--cyan);font:1.15rem 'DM Mono',monospace}.mini-stat small{color:var(--muted);font-size:.67rem}
+    section{padding:83px 0}.section-top{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:32px}.section-title{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.06em;line-height:1.12;margin:8px 0 10px}.section-desc{max-width:660px;color:var(--muted);margin:0;font-size:.94rem}
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}.panel,.skill-card,.project,.edu-card,.timeline-item{border:1px solid var(--line);background:linear-gradient(145deg,rgba(17,29,47,.88),rgba(12,21,35,.88));border-radius:16px}
+    .panel{padding:27px}.panel p{margin:0;color:var(--muted)}.panel p+p{margin-top:15px}
+    .facts{display:grid;grid-template-columns:1fr 1fr;gap:11px}.fact{padding:17px;border:1px solid var(--line);background:rgba(255,255,255,.025);border-radius:12px}.fact small{display:block;color:var(--muted);font-size:.7rem;margin-bottom:4px}.fact strong{font-size:.88rem}
+    .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill-card{padding:21px;transition:.2s}.skill-card:hover,.project:hover{border-color:rgba(94,234,212,.38);transform:translateY(-3px)}
+    .skill-symbol{width:40px;height:40px;display:grid;place-items:center;border-radius:11px;background:rgba(94,234,212,.09);color:var(--cyan);font:1.15rem 'DM Mono',monospace;margin-bottom:15px}
+    h3{font-size:1rem;margin:0 0 8px}.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:13px}.tag{border:1px solid var(--line);background:rgba(255,255,255,.025);color:#c2d0e3;padding:4px 8px;border-radius:7px;font: .68rem 'DM Mono',monospace}
+    .timeline{display:grid;gap:13px}.timeline-item{display:grid;grid-template-columns:175px 1fr;gap:24px;padding:23px}.timeline-date{color:var(--cyan);font:.74rem 'DM Mono',monospace}.timeline-item p,.project p,.edu-card p{color:var(--muted);font-size:.88rem;margin:6px 0 0}
+    .project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.project{padding:25px;transition:.2s}.project-number{font:.72rem 'DM Mono',monospace;color:var(--cyan)}.project h3{font-size:1.18rem;margin:12px 0 7px}.project-link{display:inline-flex;margin-top:18px;color:var(--cyan);font-size:.8rem;font-weight:800}
+    .education{display:grid;grid-template-columns:1fr 1fr;gap:15px}.edu-card{padding:23px}.edu-meta{font:.7rem 'DM Mono',monospace;color:var(--cyan);letter-spacing:.1em;margin-bottom:9px}
+    .contact{padding:42px;border:1px solid rgba(94,234,212,.22);border-radius:19px;background:radial-gradient(ellipse at 90% 10%,rgba(94,234,212,.11),transparent 25rem),linear-gradient(110deg,rgba(27,57,87,.55),rgba(13,25,41,.85));display:flex;align-items:center;justify-content:space-between;gap:28px}
+    .contact p{color:var(--muted);margin:8px 0 0}.contact h2{font-size:clamp(2rem,4vw,2.8rem);letter-spacing:-.06em;margin:7px 0}
+    footer{border-top:1px solid var(--line);padding:24px 0;color:#7e91ab;font-size:.76rem}footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:850px){.hero{grid-template-columns:1fr;gap:40px;padding-top:72px}.hero-visual{max-width:650px}.skills{grid-template-columns:repeat(2,1fr)}.section-top{display:block}.about-grid{grid-template-columns:1fr}}
+    @media(max-width:600px){.wrap{width:min(100% - 30px,var(--max))}nav{height:68px}.menu{display:block}.navlinks{display:none;position:absolute;top:67px;left:0;right:0;padding:18px 22px;background:#0b1423;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:15px}.navlinks.open{display:flex}.nav-cta{border:0;padding:0}.hero{min-height:auto;padding:65px 0 70px}h1{font-size:clamp(2.8rem,14vw,4.2rem)}.console-body{padding:18px 15px;font-size:.7rem}.mini-stats{gap:7px}.mini-stat{padding:10px}.skills,.project-grid,.education{grid-template-columns:1fr}.timeline-item{grid-template-columns:1fr;gap:6px}section{padding:65px 0}.contact{padding:26px;align-items:flex-start;flex-direction:column}.facts{gap:8px}.fact{padding:13px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+    /* Alternate palette: clean ivory, graphite and electric blue */
+    :root{
+      --bg:#f4f7fb;--surface:#ffffff;--surface2:#edf2f8;--text:#172338;
+      --muted:#5d6c82;--line:rgba(35,57,88,.14);--cyan:#1769e0;
+      --blue:#6d55d8;--lime:#16865f;
+    }
+    body{
+      background:radial-gradient(ellipse at 85% 0%,rgba(89,139,232,.13),transparent 34rem),
+      radial-gradient(ellipse at 0% 45%,rgba(42,163,145,.08),transparent 30rem),var(--bg);
+      color:var(--text);
+    }
+    header{background:rgba(248,250,253,.88);border-bottom-color:var(--line)}
+    .brand b{color:var(--cyan)}
+    .navlinks{color:#5d6c82}
+    .navlinks a:hover{color:var(--cyan)}
+    .nav-cta{border-color:rgba(23,105,224,.3);color:var(--cyan)}
+    .menu{color:var(--text);border-color:var(--line)}
+    .availability{border-color:rgba(22,134,95,.22);background:rgba(22,134,95,.07);color:#13714f}
+    .pulse{background:#16865f;box-shadow:0 0 12px rgba(22,134,95,.4)}
+    .overline{color:#1769e0}
+    h1 span{background:linear-gradient(100deg,#2458a6 4%,#1769e0 52%,#168b82 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero-copy,.section-desc,.panel p,.fact small,.timeline-item p,.project p,.edu-card p,.contact p{color:var(--muted)}
+    .primary{background:linear-gradient(110deg,#1769e0,#477fe9);color:#fff;box-shadow:0 10px 25px rgba(23,105,224,.18)}
+    .secondary{border-color:var(--line);background:#fff;color:#24344d}
+    .glow{background:rgba(67,123,220,.12)}
+    .console{border-color:rgba(57,91,143,.2);background:linear-gradient(145deg,#172943,#101d31);box-shadow:0 24px 65px rgba(33,56,91,.16)}
+    .console-head{border-bottom-color:rgba(255,255,255,.12)}
+    .console-body{color:#c5d5eb}
+    .console-footer{border-top-color:rgba(255,255,255,.12);color:#91a7c2}
+    .mini-stat,.panel,.skill-card,.project,.edu-card,.timeline-item{
+      border-color:var(--line);background:rgba(255,255,255,.9);
+      box-shadow:0 8px 24px rgba(33,56,91,.035);
+    }
+    .mini-stat small{color:var(--muted)}
+    .mini-stat strong{color:#1769e0}
+    .fact{border-color:var(--line);background:#f7f9fc}
+    .skill-symbol{background:rgba(23,105,224,.09);color:#1769e0}
+    .tag{border-color:var(--line);background:#f5f8fc;color:#42536c}
+    .timeline-date,.project-number,.project-link,.edu-meta{color:#1769e0}
+    .project:hover,.skill-card:hover{border-color:rgba(23,105,224,.38)}
+    .contact{
+      border-color:rgba(23,105,224,.2);
+      background:radial-gradient(ellipse at 90% 10%,rgba(23,105,224,.10),transparent 25rem),
+      linear-gradient(110deg,#e8f0fc,#f9fbfe);
+    }
+    footer{border-top-color:var(--line);color:#687990}
+    @media(max-width:600px){.navlinks{background:#f8fafd;border-bottom-color:var(--line)}}
+
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main navigation">
+      <a class="brand" href="#home">VRAJANATH<b>.</b></a>
+      <button class="menu" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="navlinks" id="navlinks">
+        <a href="#about">About</a><a href="#skills">Technical skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a class="nav-cta" href="#contact">Let's connect ↗</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="wrap hero" id="home">
+    <div>
+      <div class="availability"><span class="pulse"></span> Open to cloud opportunities</div>
+      <div class="overline" style="margin-top:28px">Cloud · Infrastructure · Automation</div>
+      <h1>Building reliable<br><span>cloud foundations.</span></h1>
+      <p class="hero-copy">I'm Vrajanath Vijay T M, an aspiring Cloud Engineer and BCA graduate focused on AWS, Linux administration, networking and infrastructure automation. I enjoy turning cloud concepts into practical, well-documented solutions.</p>
+      <div class="actions"><a class="btn primary" href="#projects">Explore projects <span>↗</span></a><a class="btn secondary" href="#contact">Contact me</a></div>
+    </div>
+    <div class="hero-visual">
+      <div class="glow"></div>
+      <div class="console">
+        <div class="console-head"><i></i><i></i><i></i><span>cloud-lab / terminal</span></div>
+        <div class="console-body">
+          <div><span class="prompt">vijay@cloud-lab</span>:<span style="color:#9db8df">~</span>$ <span class="cmd">whoami</span></div>
+          <div>Vrajanath Vijay T M</div><br>
+          <div><span class="prompt">vijay@cloud-lab</span>:~$ <span class="cmd">cat focus.txt</span></div>
+          <div><span class="success">AWS Cloud Infrastructure</span></div>
+          <div><span class="success">Linux &amp; System Administration</span></div>
+          <div><span class="success">Networking &amp; IAM Security</span></div>
+          <div><span class="success">Terraform &amp; Automation</span></div><br>
+          <div class="comment"># Learn continuously. Build responsibly.</div>
+          <div><span class="prompt">vijay@cloud-lab</span>:~$ <span class="cmd">_</span></div>
+        </div>
+        <div class="console-footer"><span>ENVIRONMENT: LEARNING LAB</span><span>STATUS: ACTIVE</span></div>
+      </div>
+      <div class="mini-stats">
+        <div class="mini-stat"><strong>AWS</strong><small>Cloud platform</small></div>
+        <div class="mini-stat"><strong>Linux</strong><small>System skills</small></div>
+        <div class="mini-stat"><strong>IaC</strong><small>Terraform basics</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about"><div class="wrap">
+    <div class="section-top"><div><div class="overline">01 / Profile</div><h2 class="section-title">About me</h2><p class="section-desc">A practical learner building a career around cloud infrastructure, systems and reliable technology operations.</p></div></div>
+    <div class="about-grid">
+      <div class="panel"><p>I'm a Bachelor of Computer Applications graduate developing hands-on skills in cloud computing and DevOps. My learning journey includes AWS resource configuration, Linux administration, networking fundamentals, access management and infrastructure as code.</p><p>I have also gained exposure to data analysis through a Power BI internship and explored application development and machine learning through an academic project. I value curiosity, structured troubleshooting and continuous improvement.</p></div>
+      <div class="facts">
+        <div class="fact"><small>Location</small><strong>Kerala, India</strong></div><div class="fact"><small>Qualification</small><strong>BCA Graduate</strong></div>
+        <div class="fact"><small>Primary interest</small><strong>Cloud Engineering</strong></div><div class="fact"><small>Also interested in</small><strong>DevOps &amp; Linux</strong></div>
+        <div class="fact"><small>Languages</small><strong>English, Malayalam</strong></div><div class="fact"><small>Approach</small><strong>Learn · Build · Improve</strong></div>
+      </div>
+    </div>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <div class="section-top"><div><div class="overline">02 / Technical stack</div><h2 class="section-title">Tools I work with</h2><p class="section-desc">Technologies studied and practised through coursework, labs and personal projects.</p></div></div>
+    <div class="skills">
+      <article class="skill-card"><div class="skill-symbol">☁</div><h3>Cloud &amp; AWS</h3><div class="tags"><span class="tag">AWS</span><span class="tag">EC2</span><span class="tag">VPC</span><span class="tag">IAM</span><span class="tag">EBS</span><span class="tag">Snapshots</span><span class="tag">S3</span><span class="tag">EKS basics</span></div></article>
+      <article class="skill-card"><div class="skill-symbol">⌘</div><h3>Infrastructure &amp; DevOps</h3><div class="tags"><span class="tag">Terraform</span><span class="tag">Infrastructure as Code</span><span class="tag">Git</span><span class="tag">Shell scripting</span><span class="tag">Nginx</span></div></article>
+      <article class="skill-card"><div class="skill-symbol">$_</div><h3>Linux &amp; Systems</h3><div class="tags"><span class="tag">Linux</span><span class="tag">Ubuntu</span><span class="tag">Red Hat</span><span class="tag">Windows</span><span class="tag">CLI</span><span class="tag">SSH</span></div></article>
+      <article class="skill-card"><div class="skill-symbol">⇄</div><h3>Networking &amp; Security</h3><div class="tags"><span class="tag">IPv4</span><span class="tag">Subnetting</span><span class="tag">VPC routing</span><span class="tag">Security groups</span><span class="tag">MFA</span><span class="tag">IAM policies</span></div></article>
+      <article class="skill-card"><div class="skill-symbol">⌁</div><h3>Programming &amp; Data</h3><div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Power BI</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Node.js</span></div></article>
+      <article class="skill-card"><div class="skill-symbol">✧</div><h3>Platforms &amp; Concepts</h3><div class="tags"><span class="tag">Azure fundamentals</span><span class="tag">Machine Learning</span><span class="tag">Streamlit</span><span class="tag">SQLite</span><span class="tag">Cloud networking</span></div></article>
+    </div>
+  </div></section>
+
+  <section id="experience"><div class="wrap">
+    <div class="section-top"><div><div class="overline">03 / Experience</div><h2 class="section-title">Learning by doing</h2><p class="section-desc">Professional exposure and hands-on practice that connect technical concepts with real tasks.</p></div></div>
+    <div class="timeline">
+      <article class="timeline-item"><div class="timeline-date">INTERNSHIP · 2026</div><div><h3>Power BI Intern</h3><strong>Quest Innovations Solution Pvt. Ltd.</strong><p>Gained practical exposure to data analysis and business intelligence using Microsoft Power BI, working with data and presenting insights through visual reports.</p></div></article>
+      <article class="timeline-item"><div class="timeline-date">PRACTICAL LABS</div><div><h3>Cloud &amp; Linux Administration</h3><p>Practised AWS resource configuration, Linux user and permission management, SSH connectivity, storage operations, web-server setup, networking fundamentals and shell scripting.</p></div></article>
+    </div>
+  </div></section>
+
+  <section id="projects"><div class="wrap">
+    <div class="section-top"><div><div class="overline">04 / Selected work</div><h2 class="section-title">Projects &amp; practice</h2><p class="section-desc">A selection of academic development work and infrastructure labs.</p></div></div>
+    <div class="project-grid">
+      <article class="project"><div class="project-number">PROJECT 01 / APPLICATION DEVELOPMENT</div><h3>MediGuard AI</h3><p>Co-developed an academic Streamlit application that uses a machine-learning model to predict possible diseases from selected symptoms and presents prediction confidence, descriptions and precautions. Includes user authentication and SQLite-based history management.</p><div class="tags"><span class="tag">Python</span><span class="tag">Scikit-learn</span><span class="tag">Streamlit</span><span class="tag">SQLite</span><span class="tag">Pandas</span></div></article>
+      <article class="project"><div class="project-number">LAB 02 / CLOUD INFRASTRUCTURE</div><h3>AWS Infrastructure Labs</h3><p>Hands-on practice with foundational AWS services, including EC2 provisioning, VPC and subnet configuration, IAM roles and policies, EBS storage, security groups and cloud connectivity troubleshooting.</p><div class="tags"><span class="tag">AWS</span><span class="tag">EC2</span><span class="tag">VPC</span><span class="tag">IAM</span><span class="tag">EBS</span></div></article>
+      <article class="project"><div class="project-number">LAB 03 / AUTOMATION</div><h3>Terraform &amp; Web Hosting</h3><p>Explored infrastructure-as-code concepts and deployment workflows, alongside configuring web-server environments and hosting a personal portfolio.</p><div class="tags"><span class="tag">Terraform</span><span class="tag">Linux</span><span class="tag">Nginx</span><span class="tag">Netlify</span></div></article>
+    </div>
+  </div></section>
+
+  <section id="education"><div class="wrap">
+    <div class="section-top"><div><div class="overline">05 / Education</div><h2 class="section-title">Academic background</h2></div></div>
+    <div class="education">
+      <article class="edu-card"><div class="edu-meta">UNDERGRADUATE DEGREE</div><h3>Bachelor of Computer Applications (BCA)</h3><strong>Bengaluru North University</strong><p>Kolar, Karnataka · Graduated 2025</p></article>
+      <article class="edu-card"><div class="edu-meta">HIGHER SECONDARY</div><h3>Computer Science</h3><strong>MVHSS Ariyallur</strong><p>Malappuram, Kerala · 2021–2023</p></article>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <div class="contact">
+      <div><div class="overline">06 / Get in touch</div><h2>Let's build something reliable.</h2><p>Interested in entry-level Cloud Engineer, Cloud Support and DevOps opportunities.</p></div>
+      <div class="actions"><a class="btn primary" href="mailto:vrajanathvijay3600@gmail.com">Email me ↗</a><a class="btn secondary" href="https://www.linkedin.com/in/vrajanathvijaytm/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>
+    </div>
+    <p style="color:#8194ad;font-size:.76rem;margin:14px 2px 0">vrajanathvijay3600@gmail.com · linkedin.com/in/vrajanathvijaytm</p>
+  </div></section>
+</main>
+<footer><div class="wrap"><span>© <span id="year"></span> Vrajanath Vijay T M</span><span>Designed for Cloud Engineering · Kerala, India</span></div></footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const menuBtn = document.getElementById('menuBtn');
+  const navlinks = document.getElementById('navlinks');
+  menuBtn.addEventListener('click', () => {
+    const open = navlinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(open));
+  });
+  navlinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+    navlinks.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+  }));
+</script>
+</body>
+</html>
